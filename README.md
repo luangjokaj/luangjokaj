@@ -13,11 +13,11 @@ My name is Luan. I'm a UX Engineer & Designer. Obsessed with visual goodness, de
 
 - 📖 [**Doccupine**](https://docs.doccupine.com) - Generate beautiful documentation websites. AI-ready.
 - 🍒 [**Cherry**](https://cherry.al/) - A design system to build the web.
-- 🎈 [**WordPressify**](https://www.wordpressify.co/) - Automate your WordPress development workflow.
+- 🎈 [**WordPressify**](https://wordpressify.co/) - Automate your WordPress development workflow.
 
 And [more...](https://github.com/luangjokaj)
 
-Let's work together 👉 [**Riangle**](https://www.riangle.com)
+Let's work together 👉 [**Riangle**](https://riangle.com)
 
 PS: I use VIM by the way.
 
