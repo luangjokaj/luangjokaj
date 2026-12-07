@@ -12,6 +12,7 @@ My name is Luan. I'm a UX Engineer & Designer. Obsessed with visual goodness, de
 🚀 Some of my open-source projects:
 
 - 📖 [**Doccupine**](https://docs.doccupine.com) - Generate beautiful documentation websites. AI-ready.
+- 📬 [**Nimbra**](https://nimbra.me/) - Blazing fast mail. No bloat. Written in Rust, free and open-source.
 - 🍒 [**Cherry**](https://cherry.al/) - A design system to build the web.
 - 🎈 [**WordPressify**](https://wordpressify.co/) - Automate your WordPress development workflow.
 
